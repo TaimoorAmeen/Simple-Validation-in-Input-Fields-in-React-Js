@@ -1,29 +1,10 @@
-.user-list{
-  display: flex;
-  justify-content: space-around;
-  border: 1px solid #aaa;
-  margin: 0;
-  padding: 10px;
-  list-style-type: none;
+.error{
+  border: 1px solid red;
+}
+.error:focus{
+  outline: 1px solid red;
 }
 
-.user-list-head{
-  font-size: 20px;
-  font-weight: bold;
-}
-.nav-list{
-  display: flex;
-  width: 400px;
-  justify-content: space-around;
-  list-style: none;
-}
-.nav-list .list-links{
-  text-decoration: none;
-  font-size: 1.6rem;
-  color: #27aaaa;
-}
-.active{
-  font-weight: bold;
-  border-bottom: 2px solid #728711;
-  
+.red-color{
+  color: red;
 }
